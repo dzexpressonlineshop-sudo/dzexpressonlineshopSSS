@@ -1,0 +1,1 @@
+const s=document.getElementById('wilaya');WILAYAS.forEach(w=>s.innerHTML+=`<option value='${w.id}'>${w.id} ${w.name}</option>`);document.getElementById('f').onsubmit=async(e=>{e.preventDefault();alert('اربط هنا SheetDB: https://sheetdb.io/api/v1/u2bi74veb32hq');};

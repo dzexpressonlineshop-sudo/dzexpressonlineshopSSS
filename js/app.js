@@ -1,0 +1,1 @@
+document.getElementById('products').innerHTML=PRODUCTS.map(p=>`<div class='card'><img src='${p.image}'><h3>${p.name}</h3><p>${p.price} دج</p><a href='order.html?id=${p.id}'>اطلب الآن</a></div>`).join('');

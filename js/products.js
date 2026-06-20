@@ -1,0 +1,1 @@
+const PRODUCTS=[{id:1,name:'منتج تجريبي',price:2500,image:'https://via.placeholder.com/300'}];

@@ -1,0 +1,1 @@
+const WILAYAS=[{id:19,name:'سطيف',office:350,home:550},{id:16,name:'الجزائر',office:100,home:250},{id:9,name:'بليدة',office:0,home:250}];
